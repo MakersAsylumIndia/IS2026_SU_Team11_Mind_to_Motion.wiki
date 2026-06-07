@@ -1,6 +1,1 @@
-## DAY 1
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Today, we focused on developing essential fabrication and workshop skills while preparing for the main build. First, we learned the fundamentals of soldering and practiced creating reliable solder joints on electronic components. To apply these skills, we assembled a custom badge featuring colour-changing LEDs mounted on a PCB, gaining hands-on experience with electronic assembly. We also learned basic woodworking techniques using non-powered hand tools and successfully cut and shaped a wooden block, improving our ability to work with physical materials safely and accurately. Finally, we planned the overall project, reviewed the design requirements, checked the availability of all necessary materials and components, and ensured that everything required for the next stages of construction was ready.
