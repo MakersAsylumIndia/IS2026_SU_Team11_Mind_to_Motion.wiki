@@ -1,6 +1,5 @@
-## DAY 2
+On Day 2, we expanded our fabrication and prototyping skills across multiple disciplines. We learned the fundamentals of 3D printing and applied them by designing and manufacturing a custom name-tag stamp using Fusion 360 for CAD design and a Bambu Lab 3D printer for fabrication. We also learned laser cutting techniques and created a personalised name-tag keychain, designing the model in Fusion 360 and preparing the cutting files in LightBurn.
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+In addition, we received training in woodworking with power tools, including the use of a power drill, orbital sander, and electric cutting tools. Using these skills, we fabricated a wooden handle for the custom stamp. We further developed our prototyping abilities by learning how to rapidly design, test, and refine project ideas.
+
+On the electronics side, we began soldering the Muscle BioAmp BisCute shields that will be used in the final system and created a complete circuit diagram outlining the electrical connections for the project. These activities marked the transition from skill development into the early stages of project assembly and integration.
