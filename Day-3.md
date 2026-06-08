@@ -1,6 +1,5 @@
-## DAY 3
+Day 3 began with an emotion regulation and team-building exercise that focused on non-verbal communication. The activity helped develop collaboration, active observation, and communication skills, which are important when working together on technical projects.
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Following this, we continued work on the electronics portion of the project by soldering the remaining components onto one of the Muscle BioAmp BisCute modules. Once assembly was complete, we began testing the system and collecting EMG signal values from muscle contractions. During testing, we encountered issues with the electrode setup, which resulted in inconsistent readings. After troubleshooting the placement and connections of the electrodes, we were able to resolve the problem and obtain reliable signals.
+
+With stable EMG readings available, we moved on to implementing the core functionality of the project. Thresholds were established to distinguish between weak and strong muscle flexes. These signals were then mapped to computer mouse actions, allowing a weak flex to trigger a left-click and a strong flex to trigger a right-click. By the end of the day, we had successfully demonstrated EMG-based click control, marking a major milestone in the development of the system.
