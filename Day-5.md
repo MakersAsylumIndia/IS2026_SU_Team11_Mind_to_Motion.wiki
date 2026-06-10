@@ -1,6 +1,3 @@
 ## DAY 5
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Today, we focused on refining both the technical and design aspects of our project. We clarified our project’s story, target audience, goals, and objectives, which helped us better understand how to present our solution effectively. On the technical side, we tested and finalized the IMU sensor code, as well as tested and finalized the EMG electrode code to ensure reliable signal detection. We also soldered the necessary components together and reinforced weaker connections with hot glue to improve durability. In addition, we began the prototyping phase by creating sketches and planning the overall design before starting the CAD model for the enclosure. Finally, we successfully compiled and integrated both the EMG and IMU codes, bringing us closer to a fully functional system.
