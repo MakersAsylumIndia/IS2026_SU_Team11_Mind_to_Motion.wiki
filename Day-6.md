@@ -1,6 +1,5 @@
-## DAY 6
+On Day 6, we discovered that the EMG system still had bugs, so we rebuilt it and fixed the underlying hardware issues. This included correcting unstable signal behaviour, reworking parts of the code, and rechecking soldered connections. We also improved the overall device structure by creating a case to hold the electronics securely.
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+A number of practical issues were solved on this day. The first PLA enclosure did not fit all the hardware properly, so we had to modify it by drilling a hole for wire passage. Some solder joints also came undone during handling, so they had to be repaired and reinforced. The first IMU module was faulty and had to be replaced. Earlier in the process, because the wearable strap was not ready, we had temporarily taped the BioAmp to the table and the sensors to a tester’s hand using masking tape to reduce movement and improve stability during readings.
+
+We also created the PowerPoint presentation for the final demo and completed another round of integration testing. By the end of the day, the EMG and IMU systems were compiled together, tested again, and working properly.
